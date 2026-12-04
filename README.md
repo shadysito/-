@@ -13,9 +13,8 @@
 𖹭 ֶָ֢ 𝓱𝓾𝓰𝓮 𝓯𝓪𝓷 𝓸𝓯 **𝓔𝓶𝓲𝓷𝓮𝓶**, **𝓜𝓲𝓬𝓱𝓪𝓮𝓵 𝓙𝓪𝓬𝓴𝓼𝓸𝓷**, 𝓪𝓷𝓭 **𝓣𝓱𝓮 𝓑𝓮𝓪𝓽𝓵𝓮𝓼** 
 !! 𖹭 ֶָ֢
 
-<p align="left">
-https://files.catbox.moe/snyzq1.gif width="110" />https://files.catbox.moe/nt7ilx.gif width="110" />https://files.catbox.moe/p02k39.gifwidth="110" />
-</p>
+
+<p align="left">   https://files.catbox.moe/snyzq1.gif width="110" />https://files.catbox.moe/nt7ilx.gif width="110" />https://files.catbox.moe/p02k39.gifwidth="110" /> </p>
 
 
 𝓶𝔂 𝓸𝓫𝓼𝓮𝓼𝓼𝓲𝓸𝓷 𝔀𝓲𝓽𝓱 𝓔𝓶𝓲𝓷𝓮𝓶 𝓱𝓪𝓼 𝓪𝓷 𝓸𝓫𝓼𝓮𝓼𝓼𝓲𝓸𝓷 𝓽𝓱𝓪𝓽 𝓐𝓛𝓢𝓞 𝓱𝓪𝓼 𝓪𝓷 𝓸𝓫𝓼𝓮𝓼𝓼𝓲𝓸𝓷!!
