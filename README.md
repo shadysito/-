@@ -7,16 +7,24 @@
 <img src= https://files.catbox.moe/w64077.jpg width="280" />
 
 ᵗ᷒ᰰ 𝓪𝓰𝓮 & 𝓰𝓮𝓷𝓭𝓮𝓻: 𝓹𝓻𝓲𝓿𝓪𝓽𝓮 / 𝓷𝓸𝓽 𝓼𝓱𝓪𝓻𝓲𝓷𝓰
+
 ᵗ᷒ᰰ 𝓘𝓷𝓽𝓮𝓻𝓮𝓼𝓽𝓼:𝓭𝓻𝓪𝔀𝓲𝓷𝓰, 𝓹𝓪𝓲𝓷𝓽𝓲𝓷𝓰, 𝓪𝓷𝓭 𝓶𝓾𝓼𝓲𝓬
+
 ᵗ᷒ᰰ 𝓼𝓽𝓾𝓭𝔂𝓲𝓷𝓰 𝓰𝓻𝓪𝓹𝓱𝓲𝓬 𝓭𝓮𝓼𝓲𝓰𝓷! 
+
+ᵗ᷒ᰰ 𝓘'𝓶 𝓼𝓪𝓿𝓲𝓷𝓰 𝓾𝓹 𝓯𝓸𝓻 𝓑𝓪𝓼𝓼 𝓫𝓮𝓬𝓪𝓾𝓼𝓮 𝓘 𝔀𝓪𝓷𝓽 𝓽𝓸 𝓫𝓮 𝓪𝓫𝓵𝓮 𝓽𝓸 𝓹𝓵𝓪𝔂
+
+────۶ৎ────────۶ৎ────
 
 𖹭 ֶָ֢ 𝓱𝓾𝓰𝓮 𝓯𝓪𝓷 𝓸𝓯 **𝓔𝓶𝓲𝓷𝓮𝓶**, **𝓜𝓲𝓬𝓱𝓪𝓮𝓵 𝓙𝓪𝓬𝓴𝓼𝓸𝓷**, 𝓪𝓷𝓭 **𝓣𝓱𝓮 𝓑𝓮𝓪𝓽𝓵𝓮𝓼** 
 !! 𖹭 ֶָ֢
 
-<img src= https://files.catbox.moe/snyzq1.gif width="110" /> <img src= https://files.catbox.moe/nt7ilx.gif width="110" /> <img src= https://files.catbox.moe/p02k39.gif width="120" />
+<img src= https://files.catbox.moe/5x5jpy.gif width="140" /> <img src= https://files.catbox.moe/nt7ilx.gif width="140" /> <img src= https://files.catbox.moe/tgq4j2.gif width="140" />
 
 
 𝓶𝔂 𝓸𝓫𝓼𝓮𝓼𝓼𝓲𝓸𝓷 𝔀𝓲𝓽𝓱 𝓔𝓶𝓲𝓷𝓮𝓶 𝓱𝓪𝓼 𝓪𝓷 𝓸𝓫𝓼𝓮𝓼𝓼𝓲𝓸𝓷 𝓽𝓱𝓪𝓽 𝓐𝓛𝓢𝓞 𝓱𝓪𝓼 𝓪𝓷 𝓸𝓫𝓼𝓮𝓼𝓼𝓲𝓸𝓷!!
+
+<img src= https://files.catbox.moe/drlmgg.jpg width="190" />
 
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
