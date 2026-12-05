@@ -4,7 +4,7 @@
 
 .⋆❀**𝓱𝓲, 𝓲'𝓶 𝓢𝓱𝓪𝓭𝔂𝓼𝓲𝓽𝓸!**.⋆❀
 
-<img src= https://files.catbox.moe/w64077.jpg width="220" />
+<img src= https://files.catbox.moe/w64077.jpg width="280" />
 
 ᵗ᷒ᰰ 𝓪𝓰𝓮 & 𝓰𝓮𝓷𝓭𝓮𝓻: 𝓹𝓻𝓲𝓿𝓪𝓽𝓮 / 𝓷𝓸𝓽 𝓼𝓱𝓪𝓻𝓲𝓷𝓰
 ᵗ᷒ᰰ 𝓘𝓷𝓽𝓮𝓻𝓮𝓼𝓽𝓼:𝓭𝓻𝓪𝔀𝓲𝓷𝓰, 𝓹𝓪𝓲𝓷𝓽𝓲𝓷𝓰, 𝓪𝓷𝓭 𝓶𝓾𝓼𝓲𝓬
@@ -22,7 +22,7 @@
 
 𝓲 𝓵𝓸𝓿𝓮 𝓜𝓪𝓻𝓼𝓱𝓪𝓵𝓵 𝓜𝓪𝓽𝓱𝓮𝓻𝓼 (𝓔𝓶𝓲𝓷𝓮𝓶) 𝓪𝓷𝓭 𝓱𝓮 𝓲𝓼 𝓵𝓲𝓽𝓮𝓻𝓪𝓵𝓵𝔂 𝓶𝔂 𝓱𝓾𝓼𝓫𝓪𝓷𝓭!
 
-https://files.catbox.moe/jd99bm.gif
+<img src= https://files.catbox.moe/jd99bm.gif width="280" />
 
 𝔂𝓸𝓾 𝓶𝓲𝓰𝓱𝓽 𝓬𝓪𝓽𝓬𝓱 𝓶𝓮 𝓸𝓷 𝓟𝓸𝓷𝔂 𝓣𝓸𝔀𝓷! 𝔀𝓱𝓮𝓽𝓱𝓮𝓻 𝓲 𝓯𝓮𝓮𝓵 𝓵𝓲𝓴𝓮 𝓬𝓱𝓪𝓽𝓽𝓲𝓷𝓰 𝓭𝓮𝓹𝓮𝓷𝓭𝓼 𝓸𝓷 𝓶𝔂 𝓶𝓸𝓸𝓭, 𝓼𝓸 𝓹𝓵𝓮𝓪𝓼𝓮 𝓭𝓸𝓷'𝓽 𝓽𝓪𝓴𝓮 𝓲𝓽 𝓹𝓮𝓻𝓼𝓸𝓷𝓪𝓵𝓵𝔂 𝓲𝓯 𝓲'𝓶 𝓺𝓾𝓲𝓮𝓽!
 
@@ -30,8 +30,8 @@ https://files.catbox.moe/jd99bm.gif
 
 ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
 
-https://files.catbox.moe/ci7vf2.png
+<img src= https://files.catbox.moe/ci7vf2.png width="280" />
 
 𝓲𝓯 𝔂𝓸𝓾 𝓶𝓪𝓭𝓮 𝓲𝓽 𝓪𝓵𝓵 𝓽𝓱𝓮 𝔀𝓪𝔂 𝓽𝓸 𝓽𝓱𝓮 𝓮𝓷𝓭, 𝓹𝓵𝓮𝓪𝓼𝓮 𝓪𝓹𝓹𝓻𝓮𝓬𝓲𝓪𝓽𝓮 𝓲𝓽 𝓬𝓾𝔃 𝓲 𝓼𝓽𝓻𝓾𝓰𝓰𝓵𝓮𝓭 𝓢𝓞 𝓱𝓪𝓻𝓭 𝓼𝓮𝓽𝓽𝓲𝓷𝓰 𝓾𝓹 𝓽𝓱𝓲𝓼 𝓻𝓮𝓹𝓸 ㅤ♡ྀི ₊
 
-https://files.catbox.moe/6r4xyw.gif
+<img src= https://files.catbox.moe/6r4xyw.gif width="280" />
